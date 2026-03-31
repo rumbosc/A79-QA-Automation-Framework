@@ -58,4 +58,9 @@ public class BaseTest {
         emailField.clear();
         emailField.sendKeys(email);
     }
+
+    protected void clickOnAvatarIcon() {
+        WebElement avatarIcon = driver.findElement(By.xpath("//img[@class='avatar']"));
+        avatarIcon.click();
+    }
 }

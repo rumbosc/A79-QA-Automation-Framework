@@ -46,8 +46,4 @@ public class ProfileNewNameTest extends BaseTest {
         currentPassfield.sendKeys(pass);
     }
 
-    private void clickOnAvatarIcon() {
-        WebElement avatarIcon = driver.findElement(By.xpath("//img[@class='avatar']"));
-        avatarIcon.click();
-    }
 }
